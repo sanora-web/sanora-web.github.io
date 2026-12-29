@@ -28,3 +28,7 @@
 
 - [SANORA WEB GitHub 프로필](https://github.com/sanora-web)
 - [프로필 README](https://github.com/sanora-web/sanora-web)
+
+## 새 가이드 글
+
+- [홈페이지 제작 완료 후 인수인계 목록: 도메인·호스팅·관리자 권한과 원본 파일](https://sanora-web.github.io/posts/2026-12-29-website-vendor-handover-ownership/): 홈페이지 제작이 끝났을 때 사업자가 넘겨받아야 할 계정, 도메인, 원본 자료와 운영 문서를 정리했습니다.
